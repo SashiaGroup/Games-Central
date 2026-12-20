@@ -1,0 +1,8 @@
+databaseChangeLog:
+  - changeSet:
+      id: 001-central-domain
+      author: central
+      changes:
+        - sqlFile:
+            path: 001-central-domain.sql
+            relativeToChangelogFile: true

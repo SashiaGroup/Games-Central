@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="895" viewBox="0 0 1200 895">
+<title>How two stage clears affect progression, achievements and missions</title>
+<desc>Stage 12 is completed twice. The second run awards the daily mission but does not advance the lifetime distinct-stage milestone.</desc>
+<rect width="1200" height="895" fill="#f3f6fa"/>
+<g font-family="Segoe UI, Arial, sans-serif" fill="#142d47">
+<rect width="1200" height="145" fill="#112b45"/>
+<text x="50" y="46" font-size="16" letter-spacing="2" fill="#9ddeda">GAME CENTRAL   /   PROPOSED GAMEPLAY FLOW</text>
+<text x="50" y="104" font-size="38" font-weight="700" fill="white">Two clears of stage 12, one new stage</text>
+<text x="50" y="191" font-size="20">Before the first run, the player has cleared 11 different stages and finished one run today.</text>
+<g stroke="#647d96" fill="none" stroke-width="2.5">
+<path d="M600 345V398H315V444m-8-10 8 10 8-10 M600 398H885V444m-8-10 8 10 8-10"/>
+<path d="M885 675V739m-8-10 8 10 8-10"/>
+</g>
+<rect x="50" y="222" width="1100" height="123" rx="14" fill="#fff" stroke="#bfd3ea"/>
+<text x="78" y="268" font-size="27" font-weight="700" fill="#3259aa">Progression</text>
+<text x="78" y="310" font-size="21">First clear   /   2 stars</text>
+<text x="450" y="310" font-size="21">Replay   /   3 stars</text>
+<text x="820" y="310" font-size="21" font-weight="600">Best result   /   3 stars</text>
+<rect x="417" y="377" width="366" height="42" rx="21" fill="#dfe9f3"/>
+<text x="600" y="405" font-size="18" text-anchor="middle">StageCompleted · one event per run</text>
+<g transform="translate(50 450)">
+<rect width="530" height="225" rx="14" fill="white" stroke="#cbd6e3"/>
+<text x="26" y="43" font-weight="700" font-size="27" fill="#087669">Achievement</text>
+<text x="26" y="79" font-size="22">Clear 50 different stages</text>
+<text x="26" y="122" font-size="19">First clear   11 → 12</text>
+<text x="283" y="122" font-size="19">Replay   12 → 12</text>
+<rect x="26" y="144" width="478" height="10" rx="5" fill="#e1e9f1"/>
+<rect x="26" y="144" width="114.72" height="10" rx="5" fill="#087669"/>
+<text x="26" y="196" font-size="19" fill="#087669">The replay adds no new stage.</text></g>
+<g transform="translate(620 450)">
+<rect width="530" height="225" rx="14" fill="white" stroke="#cbd6e3"/>
+<text x="26" y="43" font-weight="700" font-size="27" fill="#8a500c">Mission</text>
+<text x="26" y="79" font-size="22">Complete 3 runs today</text>
+<text x="26" y="122" font-size="19">First clear   1 → 2</text>
+<text x="283" y="122" font-size="19">Replay   2 → 3</text>
+<rect x="26" y="144" width="478" height="10" rx="5" fill="#e1e9f1"/>
+<rect x="26" y="144" width="478" height="10" rx="5" fill="#8a500c"/>
+<text x="26" y="196" font-size="19" fill="#8a500c">The replay completes the mission.</text></g>
+<text x="50" y="752" font-size="21" font-weight="700">A network retry is different from a replay.</text>
+<text x="50" y="791" font-size="19">A new run ID counts as a new clear. A repeated event</text>
+<text x="50" y="820" font-size="19">for the same run leaves both counters unchanged.</text>
+<rect x="620" y="745" width="530" height="115" rx="14" fill="#112b45"/>
+<text x="646" y="788" font-size="26" font-weight="700" fill="white">Reward</text>
+<text x="646" y="829" font-size="19" fill="#9ddeda">One claimable grant for this mission window.</text>
+</g></svg>

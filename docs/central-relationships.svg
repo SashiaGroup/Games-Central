@@ -1,0 +1,166 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1350" height="1840" viewBox="0 0 1350 1840">
+<title>Game Central | Module and entity map</title>
+<rect width="1350" height="1840" fill="#f3f6fa"/>
+<g font-family="Segoe UI, Arial, sans-serif" fill="#142d47">
+<rect width="1350" height="188" fill="#112b45"/>
+<text x="50" y="65" font-size="39" font-weight="700" fill="white">Game Central</text>
+<text x="1300" y="60" font-size="20" text-anchor="end" fill="#9ddeda">Target   /   15 domain modules + shared   /   57 entities</text>
+<text x="50" y="112" font-size="24" fill="white">Game  →  Account (guest or registered)  →  Player  →  Progress, balances and items</text>
+<text x="50" y="153" font-size="20" fill="#c6d9e8">Each game has its own accounts. Linking a guest login preserves the account ID and player ID.</text>
+<text x="50" y="233" font-size="17" font-weight="700" letter-spacing="2" fill="#3259aa">GAME AND PLAYER ACCESS</text>
+<g transform="translate(50 252)">
+<rect width="402" height="232" rx="13" fill="white" stroke="#d4dfe8"/>
+<text x="22" y="38" font-size="26" font-weight="700" fill="#3259aa">Game</text>
+<text x="22" y="67" font-size="16" fill="#405972">Game availability, versions and configuration</text>
+<path d="M22 83H380" stroke="#d4dfe8"/>
+<text x="22" y="110" font-size="19">Game</text>
+<text x="22" y="136" font-size="19">GameVersion</text>
+<text x="22" y="162" font-size="19">GamePlatform</text>
+<text x="22" y="188" font-size="19">GameConfig</text>
+<text x="22" y="214" font-size="19">FeatureFlag</text>
+</g>
+<g transform="translate(474 252)">
+<rect width="402" height="232" rx="13" fill="white" stroke="#d4dfe8"/>
+<text x="22" y="38" font-size="26" font-weight="700" fill="#3259aa">Identity</text>
+<text x="22" y="67" font-size="16" fill="#405972">Guest access, sign-in and recovery</text>
+<path d="M22 83H380" stroke="#d4dfe8"/>
+<text x="22" y="110" font-size="19">Account</text>
+<text x="22" y="136" font-size="19">Credential</text>
+<text x="22" y="162" font-size="19">Session</text>
+<text x="22" y="188" font-size="19">Device</text>
+<text x="22" y="214" font-size="19">AccountBan</text>
+</g>
+<g transform="translate(898 252)">
+<rect width="402" height="232" rx="13" fill="white" stroke="#d4dfe8"/>
+<text x="22" y="38" font-size="26" font-weight="700" fill="#3259aa">Player</text>
+<text x="22" y="67" font-size="16" fill="#405972">Profile, settings and play restrictions</text>
+<path d="M22 83H380" stroke="#d4dfe8"/>
+<text x="22" y="110" font-size="19">Player</text>
+<text x="22" y="136" font-size="19">PlayerProfile</text>
+<text x="22" y="162" font-size="19">PlayerSettings</text>
+<text x="22" y="188" font-size="19">PlayerRestriction</text>
+</g>
+<text x="50" y="526" font-size="17" font-weight="700" letter-spacing="2" fill="#00746a">DEFINITIONS AND OWNERSHIP</text>
+<g transform="translate(50 545)">
+<rect width="402" height="232" rx="13" fill="white" stroke="#d4dfe8"/>
+<text x="22" y="38" font-size="26" font-weight="700" fill="#00746a">Catalog</text>
+<text x="22" y="67" font-size="16" fill="#405972">Definitions shared within one game</text>
+<path d="M22 83H380" stroke="#d4dfe8"/>
+<text x="22" y="110" font-size="19">CurrencyDefinition</text>
+<text x="22" y="136" font-size="19">ItemDefinition</text>
+<text x="22" y="162" font-size="19">ItemCategory</text>
+</g>
+<g transform="translate(474 545)">
+<rect width="402" height="232" rx="13" fill="white" stroke="#d4dfe8"/>
+<text x="22" y="38" font-size="26" font-weight="700" fill="#00746a">Economy</text>
+<text x="22" y="67" font-size="16" fill="#405972">Currency balances and journal entries</text>
+<path d="M22 83H380" stroke="#d4dfe8"/>
+<text x="22" y="110" font-size="19">LedgerAccount</text>
+<text x="22" y="136" font-size="19">WalletBalance</text>
+<text x="22" y="162" font-size="19">EconomyTransaction</text>
+<text x="22" y="188" font-size="19">EconomyEntry</text>
+</g>
+<g transform="translate(898 545)">
+<rect width="402" height="232" rx="13" fill="white" stroke="#d4dfe8"/>
+<text x="22" y="38" font-size="26" font-weight="700" fill="#00746a">Inventory</text>
+<text x="22" y="67" font-size="16" fill="#405972">Owned items and changes in ownership</text>
+<path d="M22 83H380" stroke="#d4dfe8"/>
+<text x="22" y="110" font-size="19">ItemStack</text>
+<text x="22" y="136" font-size="19">ItemInstance</text>
+<text x="22" y="162" font-size="19">InventoryTransaction</text>
+<text x="22" y="188" font-size="19">InventoryEntry</text>
+</g>
+<text x="50" y="819" font-size="17" font-weight="700" letter-spacing="2" fill="#8a500c">REWARDS AND SALES</text>
+<g transform="translate(50 838)">
+<rect width="402" height="232" rx="13" fill="white" stroke="#d4dfe8"/>
+<text x="22" y="38" font-size="26" font-weight="700" fill="#8a500c">Reward</text>
+<text x="22" y="67" font-size="16" fill="#405972">Bundles, eligibility and fulfillment</text>
+<path d="M22 83H380" stroke="#d4dfe8"/>
+<text x="22" y="110" font-size="19">RewardDefinition</text>
+<text x="22" y="136" font-size="19">RewardLine</text>
+<text x="22" y="162" font-size="19">RewardGrant</text>
+<text x="22" y="188" font-size="19">RewardClaim</text>
+</g>
+<g transform="translate(474 838)">
+<rect width="402" height="232" rx="13" fill="white" stroke="#d4dfe8"/>
+<text x="22" y="38" font-size="26" font-weight="700" fill="#8a500c">Shop</text>
+<text x="22" y="67" font-size="16" fill="#405972">Storefronts, schedules and prices</text>
+<path d="M22 83H380" stroke="#d4dfe8"/>
+<text x="22" y="110" font-size="19">Shop</text>
+<text x="22" y="136" font-size="19">Offer</text>
+<text x="22" y="162" font-size="19">OfferPrice</text>
+</g>
+<g transform="translate(898 838)">
+<rect width="402" height="232" rx="13" fill="white" stroke="#d4dfe8"/>
+<text x="22" y="38" font-size="26" font-weight="700" fill="#8a500c">Commerce</text>
+<text x="22" y="67" font-size="16" fill="#405972">Checkout and purchase fulfillment</text>
+<path d="M22 83H380" stroke="#d4dfe8"/>
+<text x="22" y="110" font-size="19">Purchase</text>
+<text x="22" y="136" font-size="19">PurchaseReward</text>
+</g>
+<text x="50" y="1112" font-size="17" font-weight="700" letter-spacing="2" fill="#70409a">PAYMENTS AND OPERATIONS</text>
+<g transform="translate(50 1131)">
+<rect width="402" height="232" rx="13" fill="white" stroke="#d4dfe8"/>
+<text x="22" y="38" font-size="26" font-weight="700" fill="#70409a">Payment</text>
+<text x="22" y="67" font-size="16" fill="#405972">External charges and refunds</text>
+<path d="M22 83H380" stroke="#d4dfe8"/>
+<text x="22" y="110" font-size="19">Payment</text>
+<text x="22" y="136" font-size="19">PaymentAttempt</text>
+<text x="22" y="162" font-size="19">Refund</text>
+</g>
+<g transform="translate(474 1131)">
+<rect width="402" height="232" rx="13" fill="white" stroke="#d4dfe8"/>
+<text x="22" y="38" font-size="26" font-weight="700" fill="#70409a">Notification</text>
+<text x="22" y="67" font-size="16" fill="#405972">Messages and delivery retries</text>
+<path d="M22 83H380" stroke="#d4dfe8"/>
+<text x="22" y="110" font-size="19">NotificationTemplate</text>
+<text x="22" y="136" font-size="19">Notification</text>
+<text x="22" y="162" font-size="19">DeliveryAttempt</text>
+</g>
+<g transform="translate(898 1131)">
+<rect width="402" height="232" rx="13" fill="white" stroke="#d4dfe8"/>
+<text x="22" y="38" font-size="26" font-weight="700" fill="#70409a">Audit</text>
+<text x="22" y="67" font-size="16" fill="#405972">History of sensitive actions</text>
+<path d="M22 83H380" stroke="#d4dfe8"/>
+<text x="22" y="110" font-size="19">AuditEntry</text>
+</g>
+<text x="50" y="1405" font-size="17" font-weight="700" letter-spacing="2" fill="#9d3959">PLANNED GAMEPLAY MODULES</text>
+<g transform="translate(50 1424)">
+<rect width="402" height="263" rx="13" fill="#fff9fb" stroke="#cd90a5" stroke-dasharray="6 4"/>
+<text x="22" y="38" font-size="26" font-weight="700" fill="#9d3959">Progression</text>
+<text x="22" y="67" font-size="16" fill="#405972">Levels, stage records and checkpoints</text>
+<path d="M22 83H380" stroke="#ebced8"/>
+<text x="22" y="110" font-size="19">PlayerProgress</text>
+<text x="22" y="136" font-size="19">LevelThreshold</text>
+<text x="22" y="162" font-size="19">StageDefinition</text>
+<text x="22" y="188" font-size="19">PlayerStageProgress</text>
+<text x="22" y="214" font-size="19">Checkpoint</text>
+<text x="22" y="240" font-size="19">ProgressionOperation</text>
+</g>
+<g transform="translate(474 1424)">
+<rect width="402" height="263" rx="13" fill="#fff9fb" stroke="#cd90a5" stroke-dasharray="6 4"/>
+<text x="22" y="38" font-size="26" font-weight="700" fill="#9d3959">Achievement</text>
+<text x="22" y="67" font-size="16" fill="#405972">Permanent milestones and badges</text>
+<path d="M22 83H380" stroke="#ebced8"/>
+<text x="22" y="110" font-size="19">AchievementCategory</text>
+<text x="22" y="136" font-size="19">Achievement</text>
+<text x="22" y="162" font-size="19">AchievementRequirement</text>
+<text x="22" y="188" font-size="19">PlayerAchievement</text>
+<text x="22" y="214" font-size="19">AchievementProgress</text>
+</g>
+<g transform="translate(898 1424)">
+<rect width="402" height="263" rx="13" fill="#fff9fb" stroke="#cd90a5" stroke-dasharray="6 4"/>
+<text x="22" y="38" font-size="26" font-weight="700" fill="#9d3959">Mission</text>
+<text x="22" y="67" font-size="16" fill="#405972">Scheduled challenges and claim windows</text>
+<path d="M22 83H380" stroke="#ebced8"/>
+<text x="22" y="110" font-size="19">Mission</text>
+<text x="22" y="136" font-size="19">MissionRequirement</text>
+<text x="22" y="162" font-size="19">MissionWindow</text>
+<text x="22" y="188" font-size="19">PlayerMission</text>
+<text x="22" y="214" font-size="19">MissionProgress</text>
+</g>
+<rect x="50" y="1710" width="1250" height="55" rx="10" fill="#dfe9f3"/>
+<text x="72" y="1745" font-size="20" font-weight="700">Shared</text>
+<text x="195" y="1745" font-size="18">Text conversion today   /   Objective rules planned for Achievement and Mission   /   No entities</text>
+<text x="50" y="1806" font-size="18" fill="#405972">Today, Player owns PlayerProgress. Moving it to Progression and adding 15 new entities brings the total from 42 to 57.</text>
+</g></svg>
