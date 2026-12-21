@@ -15,7 +15,9 @@ class CurrentAccountController {
 
     @GetMapping("/api/v1/games/{gameId}/me")
     ApiResponse<CurrentAccount> currentAccount(@AuthenticationPrincipal Jwt jwt) {
-        return ApiResponse.of(new CurrentAccount(UUID.fromString(jwt.getClaimAsString("game_id")),
-                UUID.fromString(jwt.getSubject())));
+        return ApiResponse.of(
+                new CurrentAccount(UUID.fromString(jwt.getClaimAsString("game_id")),
+                UUID.fromString(jwt.getSubject()))
+        );
     }
 }

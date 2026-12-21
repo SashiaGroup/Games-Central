@@ -718,7 +718,7 @@ create index ix_audit_target on audit.audit_entries (game_id, target_type, targe
 -- Spring Modulith owns these timestamps and maps them as absolute times.
 create table event_publication (
     id uuid primary key,
-    publication_date timestamp with time zone not null,
+    publication_date timestamp without time zone not null,
     listener_id varchar(255) not null,
     serialized_event text not null,
     event_type varchar(255) not null,

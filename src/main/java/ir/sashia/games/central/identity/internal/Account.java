@@ -1,23 +1,14 @@
 package ir.sashia.games.central.identity.internal;
 
-import jakarta.persistence.Column;
-import jakarta.persistence.Entity;
-import jakarta.persistence.EnumType;
-import jakarta.persistence.Enumerated;
-import jakarta.persistence.GeneratedValue;
-import jakarta.persistence.GenerationType;
-import jakarta.persistence.Id;
-import jakarta.persistence.Table;
-import jakarta.persistence.Version;
-import java.time.LocalDateTime;
-import java.util.UUID;
+import jakarta.persistence.*;
 import lombok.AccessLevel;
 import lombok.Builder;
 import lombok.Getter;
 import lombok.NoArgsConstructor;
 import org.hibernate.annotations.CreationTimestamp;
-import org.hibernate.annotations.JdbcTypeCode;
-import org.hibernate.type.SqlTypes;
+
+import java.time.LocalDateTime;
+import java.util.UUID;
 
 @Entity
 @Table(schema = "identity", name = "accounts")
@@ -25,8 +16,9 @@ import org.hibernate.type.SqlTypes;
 @NoArgsConstructor(access = AccessLevel.PROTECTED)
 public class Account {
 
-    public enum Type { GUEST, REGISTERED }
-    public enum Status { ACTIVE, SUSPENDED, BANNED, CLOSED }
+    public enum Type {GUEST, REGISTERED}
+
+    public enum Status {ACTIVE, SUSPENDED, BANNED, CLOSED}
 
     @Id
     @GeneratedValue(strategy = GenerationType.UUID)
@@ -43,12 +35,10 @@ public class Account {
     private UUID gameId;
 
     @Enumerated(EnumType.STRING)
-    @JdbcTypeCode(SqlTypes.VARCHAR)
     @Column(name = "type", nullable = false)
     private Type type;
 
     @Enumerated(EnumType.STRING)
-    @JdbcTypeCode(SqlTypes.VARCHAR)
     @Column(name = "status", nullable = false)
     private Status status;
 

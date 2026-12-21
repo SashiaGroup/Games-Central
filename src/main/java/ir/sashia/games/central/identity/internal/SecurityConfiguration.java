@@ -5,11 +5,12 @@ import org.springframework.boot.context.properties.EnableConfigurationProperties
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
 import org.springframework.core.env.Environment;
-import org.springframework.security.config.Customizer;
 import org.springframework.http.HttpMethod;
 import org.springframework.security.authorization.AuthorizationDecision;
+import org.springframework.security.config.Customizer;
 import org.springframework.security.config.annotation.web.builders.HttpSecurity;
 import org.springframework.security.config.annotation.web.configurers.AbstractHttpConfigurer;
+import org.springframework.security.config.annotation.web.configurers.HeadersConfigurer;
 import org.springframework.security.config.http.SessionCreationPolicy;
 import org.springframework.security.oauth2.jose.jws.MacAlgorithm;
 import org.springframework.security.oauth2.jwt.*;
@@ -63,14 +64,20 @@ class SecurityConfiguration {
                 .requestCache(AbstractHttpConfigurer::disable)
                 .logout(AbstractHttpConfigurer::disable)
                 .authorizeHttpRequests(routes -> routes
+                        .requestMatchers("/h2-console/**").permitAll()
                         .requestMatchers(HttpMethod.GET, "/actuator/health").permitAll()
                         .requestMatchers(HttpMethod.GET, "/api/v1/games/{code}/compatibility").permitAll()
-                        .requestMatchers(HttpMethod.GET, "/api/v1/games/{gameId}/me").access((auth, context) ->
-                                new AuthorizationDecision(auth.get() instanceof JwtAuthenticationToken token
-                                        && token.isAuthenticated()
-                                        && context.getVariables().get("gameId")
-                                                .equals(token.getToken().getClaimAsString("game_id"))))
+                        .requestMatchers(HttpMethod.GET, "/api/v1/games/{gameId}/me")
+                        .access((auth, context) ->
+                                new AuthorizationDecision(
+                                        auth.get() instanceof JwtAuthenticationToken token
+                                                && token.isAuthenticated()
+                                                && context.getVariables().get("gameId").equals(token.getToken().getClaimAsString("game_id"))
+                                ))
                         .anyRequest().denyAll())
+                .headers(headers -> headers
+                        .frameOptions(HeadersConfigurer.FrameOptionsConfig::sameOrigin)
+                )
                 .exceptionHandling(handler -> handler.authenticationEntryPoint(errors).accessDeniedHandler(errors))
                 .oauth2ResourceServer(resource -> resource.jwt(Customizer.withDefaults())
                         .authenticationEntryPoint(errors).accessDeniedHandler(errors))

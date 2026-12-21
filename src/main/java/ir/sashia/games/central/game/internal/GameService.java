@@ -15,7 +15,8 @@ import java.util.UUID;
 import java.util.stream.Collectors;
 
 import static ir.sashia.games.central.game.internal.GameModels.*;
-import static ir.sashia.games.central.shared.api.ApiException.Reason.*;
+import static ir.sashia.games.central.shared.api.ApiException.Reason.CONFLICT;
+import static ir.sashia.games.central.shared.api.ApiException.Reason.NOT_FOUND;
 
 @Service
 @RequiredArgsConstructor
