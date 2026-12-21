@@ -1,5 +1,7 @@
 # Game Central | Modules and entities
 
+See the [backend engineering rules](../AGENTS.md) for service boundaries, DTOs, mapping and verification.
+
 **Today** — 12 domain modules, Shared and 42 mapped entities.  
 **Planned** — 15 domain modules, Shared and 57 domain entities.
 
